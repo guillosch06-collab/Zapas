@@ -1,0 +1,236 @@
+
+.navbar-custom {
+    background-color: #cfd5e1; 
+    box-shadow: none;          
+    border: none;             
+    padding: 0;
+}
+
+
+.navbar-custom .navbar-brand,
+.navbar-custom .nav-link {
+    color: #cfd5e1;             
+    font-weight: bold;
+}
+
+
+.navbar-custom .nav-link:hover {
+    color: #cfd5e1;
+}
+
+.navbar-custom .navbar-toggler {
+    border-color: #cfd5e1;
+    background-color: #cfd5e1;
+}
+
+.navbar-custom .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='%23604878' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+.cuerpo {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    color: #6c788e;
+    margin: 10px;
+}
+
+.carousel-inner {
+    height: 100%;
+    width: 100%;
+}
+
+.img-inicio {
+    background-image: url(imagenes/unnamed.png);
+    height: 80px;
+    width: 100%;
+    background-size: auto;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin: 20px auto;
+}
+
+.fondo {
+    background-color: #ededf2;
+    padding: 40px 20px;
+}
+
+.fondo2 {
+    background-color: #cfd5e1;
+    padding: 40px 20px;
+}
+
+.sugerencia {
+    text-align: center;
+    color: white;
+    margin-bottom: 20px;
+    cursor: pointer;
+
+}
+
+.sugerencia:hover {
+    transform: scale(1.05);
+    color: aliceblue;
+}
+.card {
+    position: relative;
+    overflow: hidden;
+    background-color: #6c788e; 
+    border: 2px solid white; 
+    margin-bottom: 20px; 
+    margin-left: 15%;
+}
+
+.card-body {
+    background-color: #6c788e; 
+}
+
+.card-text {
+    color: white; 
+}
+
+.card-hover {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #a6aec1;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    opacity: 0;
+    transition: opacity 0.4s ease-in-out;
+    padding: 15px;
+    font-size: 16px;
+    border-radius: 0; 
+}
+.card-description {
+    color: white; 
+    font-size: 16px;
+    text-align: center;
+    margin-bottom: 5px; 
+}
+
+.card:hover .card-hover {
+    opacity: 1;
+}
+
+.titulo {
+    text-align: center;
+    color: #6c788e;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+
+.titulo:hover {
+    transform: scale(1.05);
+    color: aliceblue;
+    cursor: pointer;
+}
+
+
+
+.carousel-item img {
+    height: 800px;
+    width: 100%;
+    object-fit: inherit;
+}
+
+.card-text {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 25px;
+    color: white;
+    text-align: center;
+    margin-top: 10px;
+    background-color: #6c788e;
+}
+
+.card-body {
+    background-color: #6c788e;
+}
+
+.nuestro-taller {
+    text-align: center;
+    color: #6c788e;
+    margin: 20px 0;
+}
+
+
+
+.container-fluid {
+    background-color: black;
+}
+
+
+
+
+.fondo-pie {
+    background-color: #906090;
+    padding: 20px 10px;
+    text-align: center;
+}
+
+.responsdddive-iframe {
+    width: 100%;
+    height: 315px;
+    border: none;
+}
+
+.copyright {
+    margin-right: 20px;
+    text-align: center;
+}
+
+footer {
+    background: #6c788e;
+    color: #a6aec1;
+    padding: 18px 0;
+    margin-top: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+iframe {
+    border: 2px solid #a6aec1;
+    border-radius: 10px;
+    box-shadow: 0px 0px 15px blue;
+    max-width: 100%;
+    display: block;
+    margin: 0 auto;
+}
+
+row p-6 {
+    margin-top: 0;
+}
+
+footer .redes {
+    display: flex;
+    gap: 20px;
+    margin-left: 20px;
+}
+
+footer .redes a {
+    display: flex;
+    gap: 15px;
+    color: black;
+    align-items: center;
+}
+
+footer .redes a:hover {
+    color: white;
+    transform: scale(1.2);
+}
+
+@media (max-width: 800px) {
+    .card-img-top {
+        height: auto;
+    }
+
+    .card-text {
+        font-size: 20px;
+    }
+
+
+}
